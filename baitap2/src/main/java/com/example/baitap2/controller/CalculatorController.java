@@ -22,9 +22,18 @@ public class CalculatorController {
         String opSymbol = "";
 
         switch (operator) {
-            case "add": result = num1 + num2; opSymbol = "+"; break;
-            case "sub": result = num1 - num2; opSymbol = "-"; break;
-            case "mul": result = num1 * num2; opSymbol = "*"; break;
+            case "add":
+                result = num1 + num2;
+                opSymbol = "+";
+                break;
+            case "sub":
+                result = num1 - num2;
+                opSymbol = "-";
+                break;
+            case "mul":
+                result = num1 * num2;
+                opSymbol = "*";
+                break;
             case "div":
                 if (num2 != 0) result = num1 / num2;
                 else model.addAttribute("error", "Cannot divide by zero");
